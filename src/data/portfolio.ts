@@ -28,6 +28,20 @@ export const AgenticProjects: Project[] = [
     url: "https://centralgpt.app/",
   },
   {
+    name: "SkyEye",
+    description:
+      "Drone security analyst agent that turns raw patrol footage and GPS/altitude telemetry into a searchable security index. Samples frames, runs Florence-2 captioning and VisDrone-tuned YOLOv8 detection, evaluates deterministic alert rules, and uses a 9-tool LangChain/LangGraph agent with hybrid FTS5 + vector search and on-demand VLM frame inspection.",
+    tags: ["LangChain", "LangGraph", "YOLOv8", "Florence-2", "FastAPI", "React", "SQLite FTS5"],
+    git_link: "https://github.com/DineshThumma9/SkyEye",
+  },
+  {
+    name: "AIPent",
+    description:
+      "AI-powered unified VAPT agent built with LangGraph and human-in-the-loop approval gates. Orchestrates live security tools (Nmap, Nikto, OWASP ZAP, ffuf, katana, nuclei) with offline CVE grounding, SHA-256 evidence traceability, and automated Typst PDF VAPT report generation.",
+    tags: ["LangGraph", "VAPT", "Security Agents", "MCP", "FastAPI", "React"],
+    git_link: "https://github.com/DineshThumma9/AIPent",
+  },
+  {
     name: "ResumeReworker",
     description:
       "Intelligent resume engineering platform that dynamically tailors reusable LaTeX/PDF resumes to specific Job Descriptions. Integrates the Monaco editor for live fine-tuning, cloud persistence, and section-level privacy masking for community feedback on Reddit.",
@@ -84,8 +98,8 @@ export const MiscProjects: Project[] = [
   {
     name: "LibCloud",
     description:
-      "Visualizes repository dependency ecosystems as interactive SVG/PNG logo clouds. Scans multi-language project manifests, normalizes packages, resolves icons via multi-tier fallback, and renders usage-weighted vector clouds with custom theme presets.",
-    tags: ["React", "FastAPI", "D3.js", "MongoDB", "GitHub API", "Python"],
+      "Turns GitHub dependency graphs into shareable, usage-weighted SVG/PNG logo clouds. Scans multi-language manifests and workflows, filters noise, normalizes SDK aliases, resolves logos via multi-tier fallback with placeholder rejection, streams progress over SSE, and provides shareable snapshots plus an ops dashboard for scan history.",
+    tags: ["React", "FastAPI", "D3.js", "GSAP", "MongoDB", "GitHub API", "Python"],
     git_link: "https://github.com/DineshThumma9/LibCloud",
     url: "",
   },
