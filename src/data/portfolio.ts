@@ -58,11 +58,11 @@ export const AgenticProjects: Project[] = [
     url: "https://razor-renvue.vercel.app/",
   },
   {
-    name: "Unihack",
+    name: "AInricher",
     description:
       "Autonomous workflow pipeline that ingests CSVs of product catalogs and brand descriptions, crawls web documents and specs, outputs enriched product data catalogs, and groups pipeline failures for targeted retry and investigation.",
     tags: ["Agentic Workflows", "Data Enrichment", "Python", "ETL", "Cataloging"],
-    git_link: "https://github.com/DineshThumma9/UniHack",
+    git_link: "https://github.com/DineshThumma9/AInricher",
     url: "https://unihack-enrich.vercel.app/",
   },
 ];
