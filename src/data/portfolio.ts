@@ -123,6 +123,39 @@ export const MiscProjects: Project[] = [
 
 export const openSourceContributions: Contribution[] = [
   {
+    repo_name: "mesa/mesa",
+    created_date: "2026-12-18",
+    merged_date: "2026-12-19",
+    pr_id: "#4863",
+    pr_url: "https://github.com/mesa/mesa/pull/4863",
+    repo_url: "https://github.com/mesa/mesa",
+    issue: "Fixes #4862",
+    description:
+      "Deep-copied SeedSequence, Generator, and BitGenerator RNG objects per scenario/design point when replications are set to preserve paired common random numbers.",
+  },
+  {
+    repo_name: "milvus-io/milvus-lite",
+    created_date: "2026-11-15",
+    merged_date: "2026-12-17",
+    pr_id: "#382",
+    pr_url: "https://github.com/milvus-io/milvus-lite/pull/382",
+    repo_url: "https://github.com/milvus-io/milvus-lite",
+    issue: "Fixes #327",
+    description:
+      "Added typed filter expression template rendering (filter_params / expr_template_values) for Search, Query, Delete, and HybridSearch sub-requests with safe string escaping and array support.",
+  },
+  {
+    repo_name: "mesa/mesa",
+    created_date: "2026-12-16",
+    merged_date: "2026-12-16",
+    pr_id: "#4736",
+    pr_url: "https://github.com/mesa/mesa/pull/4736",
+    repo_url: "https://github.com/mesa/mesa",
+    issue: "Fixes #4735",
+    description:
+      "Implemented SignalingList.__eq__ and explicitly set __hash__ = None so equality compares contents against another SignalingList or plain list instead of object identity.",
+  },
+  {
     repo_name: "zauberzeug/nicegui",
     created_date: "2026-08-15",
     merged_date: "2026-11-13",
